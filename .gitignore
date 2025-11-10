@@ -93,3 +93,7 @@ ENV/
 # Spyder project settings
 .spyderproject
 
+.venv/
+.vscode/
+*.sqlite3-journal
+/media/
